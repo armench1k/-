@@ -4,7 +4,7 @@
 <h2>Лабораторные работы</h2>
 <table border="1" cellpadding="6" cellspacing="0">
   <tr><th>№</th><th>Работа</th><th>Ссылка</th></tr>
-  <tr><td>1</td><td>Первая лабораторная работа «Проведение общего аудита сайта: CEO, юзабилити, тексты»</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Лабараторная_работа_№1.pdf">открыть</a></td></tr>
+  <tr><td>1</td><td>Первая лабораторная работа «Проведение общего аудита сайта: CEO, юзабилити, тексты»</td><td><a href="https://github.com/armench1k/-/blob/main/%D0%9B%D0%B0%D0%B1%D0%B0%201.pdf">открыть</a></td></tr>
   <tr><td>2</td><td>Вторая лабораторная работа — «ТЕХНИЧЕСКАЯ ОПТИМИЗАЦИЯ, ДОПОЛНИТЕЛЬНЫЕ НАСТРОЙКИ»</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/Лабараторная_работа_2%20(1).pdf">открыть</a></td></tr>
   <tr><td>3</td><td>Третья лабораторная работа — Sitemap</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/sitemap.md">открыть</a></td></tr>
   <tr><td>4</td><td>Четвертая лабораторная — СЯ</td><td><a href="https://github.com/PolinaShavrina/-web--/blob/main/lab_works/lr4.md">открыть</a></td></tr>
